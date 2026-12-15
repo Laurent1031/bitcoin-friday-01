@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "$43,850 next Friday: BTC just lost $46,500 on thin year-end liquidity "
-    "while the $50,957 realized price caps every bounce, so forced sellers, "
-    "not ETF dip-buyers, set the marginal price."
+    "BTC $42,850 on Friday Dec 18: a close below the Dec 5 $43,776 low "
+    "triggers forced selling into thin year-end books, with no real bid "
+    "underneath."
 )
 
 
